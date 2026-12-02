@@ -1,0 +1,47 @@
+/* SIM-Hadir Pesantren — Custom Design Tokens & Utility Styles */
+:root {
+  --brand-royal: #1D63DC;
+  --brand-royal-deep: #1E56C5;
+  --canvas-bg: #F5F7FB;
+  --card-border: #EEF2F6;
+  --hero-start: #E0ECFF;
+  --hero-end: #F0F6FF;
+  --heading-dark: #111827;
+  --nav-inactive: #4B5563;
+  --muted-text: #6B7280;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--canvas-bg);
+  color: var(--heading-dark);
+}
+
+.font-headline {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Smooth transitions & custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F5F7FB;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+.fade-in {
+  animation: fadeIn 0.2s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
